@@ -1,1 +1,15 @@
-{ "name": "Full Automation Fitness Intelligence", "project": "Royal Fitness", "workflows": [ "Royal Fitness - Owner Reports", "Royal Fitness - Fee Payment & Renewal", "Royal Fitness - AI Monthly Plan Refresh", "Royal Fitness - AI Leads", "Royal Fitness - QR Attendance", "Royal Fitness - Error Alert", "Royal Fitness - Dashboard", "Royal Fitness - AI Admission Form", "Royal Fitness - Staff & Expenses", "Royal Fitness - AI Fee Reminders", "Royal Fitness - Google Business Automation" ], "exported_from": "n8n (gymos.app.n8n.cloud)", "status": "active" }
+name: Full Automation Fitness Intelligence
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
+
+jobs:
+  run-automation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Run automation script
+        run: echo "Running Full Automation Fitness Intelligence"
